@@ -115,7 +115,7 @@ def groq_call(path, body=None):
                                  json.dumps(body).encode() if body else None, {
         "Content-Type": "application/json", "Authorization": "Bearer " + os.environ["GROQ_API_KEY"],
         "User-Agent": "storybot"})
-    with urllib.request.urlopen(req, timeout=180) as r:
+    with urllib.request.urlopen(req, timeout=100) as r:
         return json.load(r)
 
 
