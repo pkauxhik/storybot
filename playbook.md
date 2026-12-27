@@ -22,6 +22,7 @@ Examples: DAY 1 · 06:40 | RULE 2 · DISGUISE | 9:41 PM · KITCHEN | 3 MINUTES L
 3 to 6 per part, the first one at the very start of Part 1.
 
 ## Story types that perform
+- "In this town" rule-based story (first person, present tense): Open with "In this town, [one eerie or weird rule that controls everyday life]." Give 2 quick everyday examples of how people live with the rule. Then introduce the twist: "Except me." Build rising danger across Parts 1 and 2 using on-screen time/rule stamps (e.g. DAY 1 · 06:40, RULE 2 · DO NOT SPEAK). End Part 3 with a shocking world-building twist.
 - What if scenario (third person): a world-changing premise and ONE person caught in it, e.g. "What if every
   man on Earth vanished overnight, except one?" Give the main character a name. Structure it as survival RULES
   (RULE 1 · OFFLINE, RULE 2 · DISGUISE...) and TIME JUMPS (DAY 1 -> DAY 3 -> DAY 7), with a mysterious threat
