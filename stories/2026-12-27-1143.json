@@ -1,0 +1,56 @@
+{
+  "title": "In this town, streetlamp shadows steal people.",
+  "type": "in this town",
+  "narrator": "female",
+  "captions": [
+    "In this town, streetlamp shadows steal people. (part 1) #storytime #fyp #foryou #drama",
+    "In this town, streetlamp shadows steal people. (part 2) #storytime #fyp #foryou #drama",
+    "In this town, streetlamp shadows steal people. (part 3) #storytime #fyp #foryou #drama"
+  ],
+  "parts": [
+    "[[STREET 4 \u00b7 11:58 PM]] In this town, every streetlamp must stay lit or the shadows steal the person standing next to you. My neighbor learned that rule the hard way last year when a bulb blew out on Elm Street. One second he was walking his dog. [[RULE 1 \u00b7 STAY LIT]] The next second, nothing was left on the pavement except his winter coat and a pool of absolute blackness. Everyone here carries spare bulbs in their pockets. Everyone rushes home before midnight. Except me. [[3 MINUTES LEFT]] I stand by lamp post fourteen. My heart hammers against my ribs like a trapped bird. The glass overhead starts to buzz. A high, sickening whine that vibrates straight through my skull. The yellow light flickers once. Then twice. The filament glows orange, then dims to a dying ember. Cold air rushes down the block, smelling of ozone and wet soil. A long, unnatural silhouette peels away from the brick wall across the street. It detaches completely from the building. It glides across the asphalt, stretching longer and thinner as it speeds directly toward me. I reach into my heavy canvas bag. My cold fingers close around the replacement bulb. I unscrew the hot glass, burning my palm, just as a cold whisper brushes the back of my neck. [[MIDNIGHT \u00b7 TOTAL DARK]]",
+    "[[MIDNIGHT \u00b7 THE VAULT]] The shadows missed me by a millimeter because I twisted the new bulb in just in time. But the terror does not stop when the light comes back. My six year old son Leo sleeps in his bed two blocks away, and tonight is his tenth birthday. In this town, birthdays are not celebrated with cake. They are logged in the town hall ledger. [[RULE 4 \u00b7 THE LEDGER]] I sprint through the empty alleyways, my sneakers splashing in icy puddles. The fog rolls in thick, glowing a sickly amber under the humming lamps. My phone vibrates in my pocket. A single text message from the mayor. It reads: Your son fuels sector four. Be ready. I burst through the heavy oak doors of the town hall. The main lobby is freezing. [[00:15 AM \u00b7 BASEMENT DOOR]] The grand grandfather clock strikes a deep, mournful chord. I creep down the spiral iron staircase into the sub basement. The air smells of burning copper and old paper. Heavy steel doors line the corridor, each one marked with a child's nameplate. I find number fourteen. Leo. I press my ear against the cold metal. Inside, a low, rhythmic hum vibrates through the floorboards, like a giant electric generator revving up. A mechanical click echoes from the lock. The heavy steel bolt begins to slide back on its own.",
+    "[[00:30 AM \u00b7 THE GENERATOR]] The heavy steel bolt slides back, and I know what powers the lights of this town. It is not city grid power. It is the life force of our children, wired directly into the municipal grid to keep the shadows at bay. The door swings open. Inside the humming glass chamber, Leo sits in a glowing chair, wires glowing blue against his temples, fast asleep. The main master switch sits on the wall right beside him. If I pull it, every streetlamp in town goes pitch black instantly. The shadows will flood the streets and take every single neighbor, every friend, every soul within the city limits. But my son will wake up. He will open his eyes and hold my hand. My hand hovers over the massive iron lever. The red warning light starts to flash above the door. A siren begins to wail in the distance, growing louder by the second as the whole town wakes up to the impending blackout. My fingers grip the cold metal handle. I pull down with all my weight. The humming stops. Absolute, deafening silence swallows the room. Total darkness rushes in. So... was I wrong?"
+  ],
+  "scenes": [
+    [
+      "Woman with dark hair in a dark coat standing nervously under a glowing yellow streetlamp.",
+      "A dark silhouette detaching itself from a brick wall and slithering across the asphalt.",
+      "Woman holding a replacement light bulb, sweating, looking terrified in the amber street light.",
+      "Empty street at midnight with one flickering streetlamp casting long, distorted shadows.",
+      "Close up of woman's panicked face, wide eyes, breath visible in the cold air.",
+      "A hand reaching into a heavy canvas bag filled with glass light bulbs.",
+      "A pool of blackness on the pavement with an abandoned winter coat.",
+      "Streetlamp buzzing with a small spark flying from the top glass casing."
+    ],
+    [
+      "Woman sprinting through a foggy alleyway at night, wearing a dark coat and sneakers.",
+      "Close up of a buzzing smartphone screen showing a text message in the dark.",
+      "Grand old wooden doors of a spooky town hall under a pale moonlight.",
+      "Spiraling iron staircase leading down into a dark, foggy basement.",
+      "Heavy steel door with a brass number plate reading fourteen in a creepy basement.",
+      "Woman pressing her ear against a cold metal door, looking intensely worried.",
+      "A heavy steel bolt sliding open automatically with mechanical sparks.",
+      "Dimly lit basement corridor with green emergency lights reflecting off stone walls."
+    ],
+    [
+      "A young boy with blonde hair sleeping peacefully in a glowing futuristic glass chair.",
+      "Blue glowing wires attached to the temples of a sleeping young boy.",
+      "A massive industrial iron lever mounted on a concrete basement wall.",
+      "Woman gripping a heavy iron lever with both hands, showing a fierce expression.",
+      "Red warning light flashing brightly on a concrete wall above a steel doorway.",
+      "Pitch black screen with a single faint red light glowing in the center.",
+      "Woman holding a young boy in her arms in the dark, relieved and crying.",
+      "Silhouettes of people looking confused and scared under completely dark streetlamps."
+    ]
+  ],
+  "voice": "bf_emma",
+  "premise": {
+    "type": "in this town",
+    "hook": "In this town, every streetlamp must stay lit or the shadows steal the person standing next to you.",
+    "twist": "The electricity is powered by the life force of the town's children, and your own kid is next in line.",
+    "debate": "Would you plunge the entire town into darkness to save your child, sacrificing everyone else?",
+    "score": 97
+  },
+  "caption": "In this town, streetlamp shadows steal people. (part 1) #storytime #fyp #foryou #drama"
+}
