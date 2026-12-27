@@ -12,7 +12,7 @@ import json, os, random, re, sys, urllib.request
 from datetime import date
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-MODEL = os.environ.get("GEMINI_MODEL", "gemini-flash-latest")
+MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite")
 HIST = os.path.join(HERE, "state", "history.json")
 FORCE_TYPE = os.environ.get("FORCE_TYPE", "").strip()
 VOICES = ["af_heart", "af_bella", "af_nicole", "am_michael", "am_adam", "bf_emma"]
