@@ -188,7 +188,7 @@ def nwords(text):
 
 def valid(s):
     return (isinstance(s, dict) and s.get("title") and isinstance(s.get("parts"), list) and len(s["parts"]) == 3
-            and all(isinstance(p, str) and 180 <= nwords(p) <= 360 for p in s["parts"]))
+            and all(isinstance(p, str) and 100 <= nwords(p) <= 360 for p in s["parts"]))
 
 
 WHATIF_BRAIN = """
