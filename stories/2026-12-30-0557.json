@@ -1,0 +1,56 @@
+{
+  "title": "Why does my wall repeat my thoughts?",
+  "type": "Light creepy / unsettling",
+  "narrator": "female",
+  "captions": [
+    "Why does my wall repeat my thoughts? (part 1) #storytime #fyp #foryou #drama",
+    "Why does my wall repeat my thoughts? (part 2) #storytime #fyp #foryou #drama",
+    "Why does my wall repeat my thoughts? (part 3) #storytime #fyp #foryou #drama"
+  ],
+  "parts": [
+    "[[DAY 1 \u00b7 22:15]] A raspy whisper inside my bedroom wall just mimicked the exact sentence flashing through my mind. I freeze. The house is dead silent except for the low hum of the refrigerator. The neighbor's dog barks at the basement window. Sharp. Frantic. A heavy thud echoes against the drywall right beside my bed. Then the whisper returns. I am alone in this house. Or at least I thought I was. My heart hammers against my ribs like a trapped bird. I stare at the pale blue wallpaper. It ripples slightly. Just a draft, I tell myself. Just an old house settling in the dark. [[23:30 \u00b7 LIVING ROOM]] I grab my phone and pace across the wooden floorboards. The screen glows in the pitch black. Zero bars of service. Strange. Wi-Fi is completely dead too. Outside, the neighbor's black dog is still staring straight at my foundation. Its teeth bared. It lets out a long, howling bark. [[00:15 \u00b7 BEDROOM WALL]] Instantly, the voice returns from behind the plaster. It does not just copy my thoughts. It finishes them. You think you are safe, the wall rasps in my own voice. A cold sweat breaks out across my neck. I take three slow steps toward the basement door. The brass handle feels freezing cold. I reach out my trembling fingers. I twist the knob.",
+    "[[01:30 \u00b7 HALLWAY FLOOR]] The door swings open with a sharp, echoing squeak that cuts through the quiet house. I only wanted answers, but the heavy scent of ozone and old copper spills up the stairs into my face. The basement stairs stretch downward into absolute darkness like the mouth of a cave. The dog outside stops barking abruptly. Total silence fills the air. A heavy ticking sound starts up from the deep shadows below. One second. Two seconds. Three. I grip the wooden railing so hard my knuckles turn stark white. My breath catches in my throat. [[01:45 \u00b7 TOP OF STAIRS]] The whisper speaks again from right behind my ear. Do not go down there. But the voice is not coming from the wall now. It is right beside me in the dark hallway. I whip my head around. Nobody is standing there. Just the empty corridor and the flickering hallway light overhead. The bulb pops. Darkness swallows me whole. [[02:00 AM \u00b7 BASEMENT DOOR]] The ticking speeds up into a frantic, mechanical rhythm. Something heavy drags across the concrete floor down in the basement. A slow, scraping sound. Like metal pulling against stone. I have two choices. Run out the front door right now, or step down into the dark. I take a breath. I step down onto the first wooden step. The wood groans under my weight. I reach the bottom of the stairs. My hand brushes against a hidden panel in the concrete foundation wall. It clicks open.",
+    "[[02:15 AM \u00b7 HIDDEN CRAWLSPACE]] I push the hidden panel open and step into a cramped concrete room lit by the harsh blue glow of computer monitors. I went down to check the basement and found a hidden crawlspace containing a live audio feed of my brain activity hooked up to hospital equipment. Dozens of glowing screens line the walls, flashing graphs of my heart rate, my sleep cycles, and my private thoughts in real-time. Wires snake up through the ceiling directly into my bedroom overhead. [[02:30 AM \u00b7 MONITOR WALL]] On the main desk sits a sleek silver tablet bearing the logo of the local medical center where I had routine surgery last year. But right beside it sits a half-eaten sandwich and a set of house keys belonging to my friendly next-door neighbor. A red recording light blinks steadily on the central console. The audio output box crackles to life. My own voice speaks from the speaker, laughing quietly. You were not supposed to find this room so soon. My chest tightens. The heavy metal door behind me slams shut with a loud, metallic click. The deadbolt turns automatically from the outside. [[03:15 AM \u00b7 LOCKED ROOM]] A familiar voice calls out through the intercom speaker by the door, sounding entirely too polite. I told you that dog was a good judge of character. So... was I wrong for trusting them?"
+  ],
+  "scenes": [
+    [
+      "A young woman with shoulder-length brown hair looking terrified in a dark bedroom.",
+      "A black dog barking intensely outside a basement window at night.",
+      "A close-up of pale blue wallpaper with a slight ripple effect.",
+      "A glowing smartphone screen showing zero bars of service in the dark.",
+      "The woman pacing across wooden floorboards holding her phone.",
+      "The black dog howling fiercely outside against the night sky.",
+      "The woman's hand gripping a freezing cold brass doorknob.",
+      "The basement door swinging open into pitch black darkness."
+    ],
+    [
+      "The woman looking down dark wooden basement stairs with wide eyes.",
+      "Her knuckles turning white as she grips the wooden stair railing.",
+      "A flickering hallway lightbulb about to pop and go dark.",
+      "The woman spinning around in an empty, dark hallway.",
+      "The woman's foot stepping down onto the first creaking wooden stair.",
+      "Her hand reaching out to touch a hidden panel in a concrete wall.",
+      "The hidden concrete panel clicking open to reveal a dark space.",
+      "The woman peering into the dark opening with a flashlight."
+    ],
+    [
+      "The woman stepping into a cramped crawlspace lit by blue computer screens.",
+      "Glowing monitors displaying brain activity graphs and medical data.",
+      "Wires snaking upward from the computer setup toward the ceiling.",
+      "A sleek silver tablet bearing a hospital logo on a wooden desk.",
+      "A set of house keys resting beside a half-eaten sandwich on the desk.",
+      "A red recording light blinking steadily on a central audio console.",
+      "The heavy metal crawlspace door slamming shut by itself.",
+      "The woman trapped inside looking desperately at the locked door intercom."
+    ]
+  ],
+  "voice": "bf_emma",
+  "premise": {
+    "type": "Light creepy / unsettling",
+    "hook": "Every time my neighbor's dog barks at the basement window, a strange voice repeats my exact thoughts out loud from inside my own walls.",
+    "twist": "I went down to check the basement and found a hidden crawlspace containing a live audio feed of my brain activity hooked up to hospital equipment.",
+    "debate": "Viewers will debate whether the medical experiment was placed there by a corrupt hospital or by the friendly neighbor next door.",
+    "score": 93
+  },
+  "caption": "Why does my wall repeat my thoughts? (part 1) #storytime #fyp #foryou #drama"
+}
